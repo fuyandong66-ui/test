@@ -1,0 +1,591 @@
+2026-02-13 15:35:03.035  INFO 26188 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 26188 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 15:35:03.038 DEBUG 26188 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 15:35:03.038  INFO 26188 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 15:35:03.712  INFO 26188 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 15:35:03.713  INFO 26188 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 15:35:03.735  INFO 26188 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+2026-02-13 15:35:04.462  INFO 26188 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 15:35:04.468  INFO 26188 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 15:35:04.469  INFO 26188 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 15:35:04.579  INFO 26188 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 15:35:04.579  INFO 26188 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1505 ms
+2026-02-13 15:35:04.597 ERROR 26188 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'org.springframework.security.core.userdetails.UserDetailsService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-02-13 15:35:04.612  INFO 26188 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 15:35:04.617  WARN 26188 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 15:35:04.625  INFO 26188 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 15:35:04.641 ERROR 26188 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field userDetailsService in com.venuebooking.filter.JwtAuthorizationFilter required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
+
+2026-02-13 15:35:48.067  INFO 25732 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 25732 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 15:35:48.069 DEBUG 25732 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 15:35:48.069  INFO 25732 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 15:35:48.702  INFO 25732 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 15:35:48.704  INFO 25732 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 15:35:48.724  INFO 25732 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-02-13 15:35:49.419  INFO 25732 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 15:35:49.426  INFO 25732 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 15:35:49.426  INFO 25732 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 15:35:49.533  INFO 25732 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 15:35:49.534  INFO 25732 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1427 ms
+2026-02-13 15:35:49.553 ERROR 25732 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'org.springframework.security.core.userdetails.UserDetailsService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-02-13 15:35:49.568  INFO 25732 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 15:35:49.573  WARN 25732 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 15:35:49.579  INFO 25732 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 15:35:49.594 ERROR 25732 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field userDetailsService in com.venuebooking.filter.JwtAuthorizationFilter required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
+
+2026-02-13 15:40:23.179  INFO 25164 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 25164 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 15:40:23.180 DEBUG 25164 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 15:40:23.181  INFO 25164 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 15:40:23.844  INFO 25164 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 15:40:23.846  INFO 25164 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 15:40:23.865  INFO 25164 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+2026-02-13 15:40:24.583  INFO 25164 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 15:40:24.589  INFO 25164 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 15:40:24.590  INFO 25164 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 15:40:24.697  INFO 25164 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 15:40:24.697  INFO 25164 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1481 ms
+2026-02-13 15:40:24.715 ERROR 25164 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'org.springframework.security.core.userdetails.UserDetailsService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-02-13 15:40:24.729  INFO 25164 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 15:40:24.733  WARN 25164 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 15:40:24.739  INFO 25164 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 15:40:24.757 ERROR 25164 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field userDetailsService in com.venuebooking.filter.JwtAuthorizationFilter required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
+
+2026-02-13 15:46:51.028  INFO 24972 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 24972 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 15:46:51.030 DEBUG 24972 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 15:46:51.030  INFO 24972 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 15:46:51.715  INFO 24972 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 15:46:51.717  INFO 24972 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 15:46:51.739  INFO 24972 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-02-13 15:46:52.495  INFO 24972 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 15:46:52.502  INFO 24972 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 15:46:52.502  INFO 24972 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 15:46:52.615  INFO 24972 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 15:46:52.615  INFO 24972 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1548 ms
+2026-02-13 15:46:52.632 ERROR 24972 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'org.springframework.security.core.userdetails.UserDetailsService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}
+2026-02-13 15:46:52.647  INFO 24972 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 15:46:52.652  WARN 24972 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 15:46:52.657  INFO 24972 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 15:46:52.672 ERROR 24972 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Field userDetailsService in com.venuebooking.filter.JwtAuthorizationFilter required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
+
+The injection point has the following annotations:
+	- @org.springframework.beans.factory.annotation.Autowired(required=true)
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
+
+2026-02-13 15:50:28.017  INFO 6728 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 6728 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 15:50:28.018 DEBUG 6728 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 15:50:28.019  INFO 6728 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 15:50:28.696  INFO 6728 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 15:50:28.697  INFO 6728 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 15:50:28.718  INFO 6728 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-02-13 15:50:29.428  INFO 6728 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 15:50:29.434  INFO 6728 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 15:50:29.434  INFO 6728 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 15:50:29.542  INFO 6728 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 15:50:29.543  INFO 6728 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1484 ms
+2026-02-13 15:50:30.247 ERROR 6728 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailsServiceImpl': Unsatisfied dependency expressed through field 'sysUserService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'sysUserServiceImpl': Unsatisfied dependency expressed through field 'passwordEncoder'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'securityConfig': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.BeanCurrentlyInCreationException: Error creating bean with name 'userDetailsServiceImpl': Requested bean is currently in creation: Is there an unresolvable circular reference?
+2026-02-13 15:50:30.260  INFO 6728 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 15:50:30.262  WARN 6728 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 15:50:30.271  INFO 6728 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 15:50:30.281 ERROR 6728 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The dependencies of some of the beans in the application context form a cycle:
+
+   jwtAuthorizationFilter (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.filter.JwtAuthorizationFilter.userDetailsService)
+©°©¤©¤©¤©¤©¤©´
+|  userDetailsServiceImpl (field private com.venuebooking.service.SysUserService com.venuebooking.service.impl.UserDetailsServiceImpl.sysUserService)
+¡ü     ¡ý
+|  sysUserServiceImpl (field private org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder com.venuebooking.service.impl.SysUserServiceImpl.passwordEncoder)
+¡ü     ¡ý
+|  securityConfig (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.config.SecurityConfig.userDetailsService)
+©¸©¤©¤©¤©¤©¤©¼
+
+
+Action:
+
+Relying upon circular references is discouraged and they are prohibited by default. Update your application to remove the dependency cycle between beans. As a last resort, it may be possible to break the cycle automatically by setting spring.main.allow-circular-references to true.
+
+2026-02-13 15:52:14.719  INFO 25644 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 25644 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 15:52:14.721 DEBUG 25644 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 15:52:14.721  INFO 25644 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 15:52:15.369  INFO 25644 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 15:52:15.370  INFO 25644 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 15:52:15.389  INFO 25644 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-02-13 15:52:16.109  INFO 25644 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 15:52:16.115  INFO 25644 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 15:52:16.116  INFO 25644 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 15:52:16.224  INFO 25644 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 15:52:16.224  INFO 25644 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1467 ms
+2026-02-13 15:52:16.923 ERROR 25644 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailsServiceImpl': Unsatisfied dependency expressed through field 'sysUserService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'sysUserServiceImpl': Unsatisfied dependency expressed through field 'passwordEncoder'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'securityConfig': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.BeanCurrentlyInCreationException: Error creating bean with name 'userDetailsServiceImpl': Requested bean is currently in creation: Is there an unresolvable circular reference?
+2026-02-13 15:52:16.937  INFO 25644 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 15:52:16.939  WARN 25644 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 15:52:16.945  INFO 25644 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 15:52:16.959 ERROR 25644 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The dependencies of some of the beans in the application context form a cycle:
+
+   jwtAuthorizationFilter (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.filter.JwtAuthorizationFilter.userDetailsService)
+©°©¤©¤©¤©¤©¤©´
+|  userDetailsServiceImpl (field private com.venuebooking.service.SysUserService com.venuebooking.service.impl.UserDetailsServiceImpl.sysUserService)
+¡ü     ¡ý
+|  sysUserServiceImpl (field private org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder com.venuebooking.service.impl.SysUserServiceImpl.passwordEncoder)
+¡ü     ¡ý
+|  securityConfig (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.config.SecurityConfig.userDetailsService)
+©¸©¤©¤©¤©¤©¤©¼
+
+
+Action:
+
+Relying upon circular references is discouraged and they are prohibited by default. Update your application to remove the dependency cycle between beans. As a last resort, it may be possible to break the cycle automatically by setting spring.main.allow-circular-references to true.
+
+2026-02-13 15:53:19.140  INFO 25804 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 25804 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 15:53:19.141 DEBUG 25804 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 15:53:19.141  INFO 25804 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 15:53:19.750  INFO 25804 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 15:53:19.751  INFO 25804 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 15:53:19.770  INFO 25804 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+2026-02-13 15:53:20.465  INFO 25804 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 15:53:20.473  INFO 25804 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 15:53:20.473  INFO 25804 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 15:53:20.581  INFO 25804 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 15:53:20.581  INFO 25804 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1404 ms
+2026-02-13 15:53:21.286 ERROR 25804 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailsServiceImpl': Unsatisfied dependency expressed through field 'sysUserService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'sysUserServiceImpl': Unsatisfied dependency expressed through field 'passwordEncoder'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'securityConfig': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.BeanCurrentlyInCreationException: Error creating bean with name 'userDetailsServiceImpl': Requested bean is currently in creation: Is there an unresolvable circular reference?
+2026-02-13 15:53:21.300  INFO 25804 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 15:53:21.302  WARN 25804 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 15:53:21.309  INFO 25804 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 15:53:21.319 ERROR 25804 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The dependencies of some of the beans in the application context form a cycle:
+
+   jwtAuthorizationFilter (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.filter.JwtAuthorizationFilter.userDetailsService)
+©°©¤©¤©¤©¤©¤©´
+|  userDetailsServiceImpl (field private com.venuebooking.service.SysUserService com.venuebooking.service.impl.UserDetailsServiceImpl.sysUserService)
+¡ü     ¡ý
+|  sysUserServiceImpl (field private org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder com.venuebooking.service.impl.SysUserServiceImpl.passwordEncoder)
+¡ü     ¡ý
+|  securityConfig (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.config.SecurityConfig.userDetailsService)
+©¸©¤©¤©¤©¤©¤©¼
+
+
+Action:
+
+Relying upon circular references is discouraged and they are prohibited by default. Update your application to remove the dependency cycle between beans. As a last resort, it may be possible to break the cycle automatically by setting spring.main.allow-circular-references to true.
+
+2026-02-13 16:36:14.062  INFO 27872 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 27872 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 16:36:14.064 DEBUG 27872 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 16:36:14.065  INFO 27872 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 16:36:14.748  INFO 27872 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 16:36:14.749  INFO 27872 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 16:36:14.771  INFO 27872 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-02-13 16:36:15.520  INFO 27872 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 16:36:15.527  INFO 27872 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 16:36:15.527  INFO 27872 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 16:36:15.677  INFO 27872 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 16:36:15.677  INFO 27872 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1573 ms
+2026-02-13 16:36:16.434 ERROR 27872 --- [main] o.s.b.web.embedded.tomcat.TomcatStarter  : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthorizationFilter': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'userDetailsServiceImpl': Unsatisfied dependency expressed through field 'sysUserService'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'sysUserServiceImpl': Unsatisfied dependency expressed through field 'passwordEncoder'; nested exception is org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'securityConfig': Unsatisfied dependency expressed through field 'userDetailsService'; nested exception is org.springframework.beans.factory.BeanCurrentlyInCreationException: Error creating bean with name 'userDetailsServiceImpl': Requested bean is currently in creation: Is there an unresolvable circular reference?
+2026-02-13 16:36:16.448  INFO 27872 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 16:36:16.451  WARN 27872 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Unable to start embedded Tomcat
+2026-02-13 16:36:16.458  INFO 27872 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 16:36:16.472 ERROR 27872 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The dependencies of some of the beans in the application context form a cycle:
+
+   jwtAuthorizationFilter (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.filter.JwtAuthorizationFilter.userDetailsService)
+©°©¤©¤©¤©¤©¤©´
+|  userDetailsServiceImpl (field private com.venuebooking.service.SysUserService com.venuebooking.service.impl.UserDetailsServiceImpl.sysUserService)
+¡ü     ¡ý
+|  sysUserServiceImpl (field private org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder com.venuebooking.service.impl.SysUserServiceImpl.passwordEncoder)
+¡ü     ¡ý
+|  securityConfig (field private org.springframework.security.core.userdetails.UserDetailsService com.venuebooking.config.SecurityConfig.userDetailsService)
+©¸©¤©¤©¤©¤©¤©¼
+
+
+Action:
+
+Relying upon circular references is discouraged and they are prohibited by default. Update your application to remove the dependency cycle between beans. As a last resort, it may be possible to break the cycle automatically by setting spring.main.allow-circular-references to true.
+
+2026-02-13 16:45:46.078  INFO 25300 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 25300 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 16:45:46.080 DEBUG 25300 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 16:45:46.080  INFO 25300 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 16:45:46.751  INFO 25300 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 16:45:46.752  INFO 25300 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 16:45:46.772  INFO 25300 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+2026-02-13 16:45:47.454  INFO 25300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 16:45:47.461  INFO 25300 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 16:45:47.461  INFO 25300 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 16:45:47.613  INFO 25300 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 16:45:47.613  INFO 25300 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1497 ms
+2026-02-13 16:45:48.370 DEBUG 25300 --- [main] c.v.filter.JwtAuthenticationFilter       : Filter 'jwtAuthenticationFilter' configured for use
+2026-02-13 16:45:48.371 DEBUG 25300 --- [main] c.v.filter.JwtAuthorizationFilter        : Filter 'jwtAuthorizationFilter' configured for use
+2026-02-13 16:45:48.723  INFO 25300 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@e5c8fb, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1cd8607, org.springframework.security.web.context.SecurityContextPersistenceFilter@c216b, org.springframework.security.web.header.HeaderWriterFilter@b0e207, org.springframework.web.filter.CorsFilter@1e33a6a, org.springframework.security.web.authentication.logout.LogoutFilter@10e031b, com.venuebooking.filter.JwtAuthenticationFilter@1957db0, com.venuebooking.filter.JwtAuthorizationFilter@1671897, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@c8f96, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2a58c7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@497a55, org.springframework.security.web.session.SessionManagementFilter@108c820, org.springframework.security.web.access.ExceptionTranslationFilter@17d2d51, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@3a8ad6]
+2026-02-13 16:45:49.551  INFO 25300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-02-13 16:45:49.553  WARN 25300 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException
+2026-02-13 16:45:49.781  INFO 25300 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 16:45:49.787  INFO 25300 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 16:45:49.805 ERROR 25300 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:54) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:357) ~[spring-context-5.3.29.jar:5.3.29]
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[na:1.8.0_481]
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:156) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:124) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:938) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:586) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) [spring-boot-2.7.15.jar:2.7.15]
+	at com.venuebooking.VenueBookingApplication.main(VenueBookingApplication.java:17) [classes/:na]
+Caused by: java.lang.NullPointerException: null
+	at springfox.documentation.spring.web.WebMvcPatternsRequestConditionWrapper.getPatterns(WebMvcPatternsRequestConditionWrapper.java:56) ~[springfox-spring-webmvc-3.0.0.jar:3.0.0]
+	at springfox.documentation.RequestHandler.sortedPaths(RequestHandler.java:113) ~[springfox-core-3.0.0.jar:3.0.0]
+	at springfox.documentation.spi.service.contexts.Orderings.lambda$byPatternsCondition$3(Orderings.java:89) ~[springfox-spi-3.0.0.jar:3.0.0]
+	at java.util.Comparator.lambda$comparing$77a9974f$1(Comparator.java:469) ~[na:1.8.0_481]
+	at java.util.TimSort.countRunAndMakeAscending(TimSort.java:355) ~[na:1.8.0_481]
+	at java.util.TimSort.sort(TimSort.java:220) ~[na:1.8.0_481]
+	at java.util.Arrays.sort(Arrays.java:1512) ~[na:1.8.0_481]
+	at java.util.ArrayList.sort(ArrayList.java:1464) ~[na:1.8.0_481]
+	at java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:387) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:483) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:472) ~[na:1.8.0_481]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:708) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:1.8.0_481]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:499) ~[na:1.8.0_481]
+	at springfox.documentation.spring.web.plugins.WebMvcRequestHandlerProvider.requestHandlers(WebMvcRequestHandlerProvider.java:81) ~[springfox-spring-webmvc-3.0.0.jar:3.0.0]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:193) ~[na:1.8.0_481]
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1384) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:482) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:472) ~[na:1.8.0_481]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:708) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:1.8.0_481]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:499) ~[na:1.8.0_481]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.withDefaults(AbstractDocumentationPluginsBootstrapper.java:107) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.buildContext(AbstractDocumentationPluginsBootstrapper.java:91) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.bootstrapDocumentationPlugins(AbstractDocumentationPluginsBootstrapper.java:82) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.DocumentationPluginsBootstrapper.start(DocumentationPluginsBootstrapper.java:100) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:179) ~[spring-context-5.3.29.jar:5.3.29]
+	... 14 common frames omitted
+
+2026-02-13 16:52:01.531  INFO 24792 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 24792 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 16:52:01.534 DEBUG 24792 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 16:52:01.534  INFO 24792 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 16:52:02.218  INFO 24792 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 16:52:02.219  INFO 24792 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 16:52:02.241  INFO 24792 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-02-13 16:52:02.969  INFO 24792 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 16:52:03.000  INFO 24792 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 16:52:03.000  INFO 24792 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 16:52:03.121  INFO 24792 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 16:52:03.121  INFO 24792 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1539 ms
+2026-02-13 16:52:03.905 DEBUG 24792 --- [main] c.v.filter.JwtAuthenticationFilter       : Filter 'jwtAuthenticationFilter' configured for use
+2026-02-13 16:52:03.906 DEBUG 24792 --- [main] c.v.filter.JwtAuthorizationFilter        : Filter 'jwtAuthorizationFilter' configured for use
+2026-02-13 16:52:04.258  INFO 24792 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@e5c8fb, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1cd8607, org.springframework.security.web.context.SecurityContextPersistenceFilter@c216b, org.springframework.security.web.header.HeaderWriterFilter@b0e207, org.springframework.web.filter.CorsFilter@1e33a6a, org.springframework.security.web.authentication.logout.LogoutFilter@10e031b, com.venuebooking.filter.JwtAuthenticationFilter@1957db0, com.venuebooking.filter.JwtAuthorizationFilter@1671897, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@c8f96, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2a58c7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@497a55, org.springframework.security.web.session.SessionManagementFilter@108c820, org.springframework.security.web.access.ExceptionTranslationFilter@17d2d51, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@3a8ad6]
+2026-02-13 16:52:05.096  INFO 24792 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-02-13 16:52:05.100  WARN 24792 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException
+2026-02-13 16:52:05.341  INFO 24792 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 16:52:05.348  INFO 24792 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 16:52:05.368 ERROR 24792 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:54) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:357) ~[spring-context-5.3.29.jar:5.3.29]
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[na:1.8.0_481]
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:156) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:124) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:938) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:586) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) [spring-boot-2.7.15.jar:2.7.15]
+	at com.venuebooking.VenueBookingApplication.main(VenueBookingApplication.java:17) [classes/:na]
+Caused by: java.lang.NullPointerException: null
+	at springfox.documentation.spring.web.WebMvcPatternsRequestConditionWrapper.getPatterns(WebMvcPatternsRequestConditionWrapper.java:56) ~[springfox-spring-webmvc-3.0.0.jar:3.0.0]
+	at springfox.documentation.RequestHandler.sortedPaths(RequestHandler.java:113) ~[springfox-core-3.0.0.jar:3.0.0]
+	at springfox.documentation.spi.service.contexts.Orderings.lambda$byPatternsCondition$3(Orderings.java:89) ~[springfox-spi-3.0.0.jar:3.0.0]
+	at java.util.Comparator.lambda$comparing$77a9974f$1(Comparator.java:469) ~[na:1.8.0_481]
+	at java.util.TimSort.countRunAndMakeAscending(TimSort.java:355) ~[na:1.8.0_481]
+	at java.util.TimSort.sort(TimSort.java:220) ~[na:1.8.0_481]
+	at java.util.Arrays.sort(Arrays.java:1512) ~[na:1.8.0_481]
+	at java.util.ArrayList.sort(ArrayList.java:1464) ~[na:1.8.0_481]
+	at java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:387) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:483) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:472) ~[na:1.8.0_481]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:708) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:1.8.0_481]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:499) ~[na:1.8.0_481]
+	at springfox.documentation.spring.web.plugins.WebMvcRequestHandlerProvider.requestHandlers(WebMvcRequestHandlerProvider.java:81) ~[springfox-spring-webmvc-3.0.0.jar:3.0.0]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:193) ~[na:1.8.0_481]
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1384) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:482) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:472) ~[na:1.8.0_481]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:708) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:1.8.0_481]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:499) ~[na:1.8.0_481]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.withDefaults(AbstractDocumentationPluginsBootstrapper.java:107) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.buildContext(AbstractDocumentationPluginsBootstrapper.java:91) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.bootstrapDocumentationPlugins(AbstractDocumentationPluginsBootstrapper.java:82) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.DocumentationPluginsBootstrapper.start(DocumentationPluginsBootstrapper.java:100) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:179) ~[spring-context-5.3.29.jar:5.3.29]
+	... 14 common frames omitted
+
+2026-02-13 17:49:38.911  INFO 2332 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 2332 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 17:49:38.914 DEBUG 2332 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 17:49:38.914  INFO 2332 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 17:49:39.581  INFO 2332 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 17:49:39.583  INFO 2332 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 17:49:39.609  INFO 2332 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-02-13 17:49:40.332  INFO 2332 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 17:49:40.340  INFO 2332 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 17:49:40.340  INFO 2332 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 17:49:40.486  INFO 2332 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 17:49:40.486  INFO 2332 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1532 ms
+2026-02-13 17:49:41.364 DEBUG 2332 --- [main] c.v.filter.JwtAuthenticationFilter       : Filter 'jwtAuthenticationFilter' configured for use
+2026-02-13 17:49:41.365 DEBUG 2332 --- [main] c.v.filter.JwtAuthorizationFilter        : Filter 'jwtAuthorizationFilter' configured for use
+2026-02-13 17:49:41.944  INFO 2332 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@19c4830, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@11fa1d0, org.springframework.security.web.context.SecurityContextPersistenceFilter@1363abd, org.springframework.security.web.header.HeaderWriterFilter@13afd6c, org.springframework.web.filter.CorsFilter@8b523a, org.springframework.security.web.authentication.logout.LogoutFilter@13ffbc, com.venuebooking.filter.JwtAuthenticationFilter@d80d65, com.venuebooking.filter.JwtAuthorizationFilter@9a9f26, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@17fe2c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1351446, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@ba685a, org.springframework.security.web.session.SessionManagementFilter@12ca48c, org.springframework.security.web.access.ExceptionTranslationFilter@1af03d8, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@a6d9db]
+2026-02-13 17:49:42.775  INFO 2332 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-02-13 17:49:42.781  INFO 2332 --- [main] c.venuebooking.VenueBookingApplication   : Started VenueBookingApplication in 4.21 seconds (JVM running for 4.494)
+2026-02-13 17:50:27.877  INFO 2332 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-13 17:50:27.877  INFO 2332 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-13 17:50:27.878  INFO 2332 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-02-13 17:57:24.350  INFO 30420 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 30420 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 17:57:24.352 DEBUG 30420 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 17:57:24.352  INFO 30420 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 17:57:24.913  INFO 30420 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 17:57:24.915  INFO 30420 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 17:57:24.935  INFO 30420 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-02-13 17:57:25.664  INFO 30420 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 17:57:25.671  INFO 30420 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 17:57:25.671  INFO 30420 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 17:57:25.783  INFO 30420 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 17:57:25.783  INFO 30420 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1393 ms
+2026-02-13 17:57:26.617 DEBUG 30420 --- [main] c.v.filter.JwtAuthenticationFilter       : Filter 'jwtAuthenticationFilter' configured for use
+2026-02-13 17:57:26.617 DEBUG 30420 --- [main] c.v.filter.JwtAuthorizationFilter        : Filter 'jwtAuthorizationFilter' configured for use
+2026-02-13 17:57:27.155  INFO 30420 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1d677f5, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1d55b7e, org.springframework.security.web.context.SecurityContextPersistenceFilter@161d75a, org.springframework.security.web.header.HeaderWriterFilter@1441d5, org.springframework.web.filter.CorsFilter@197ddfc, org.springframework.security.web.authentication.logout.LogoutFilter@110fcb0, com.venuebooking.filter.JwtAuthenticationFilter@3799b, com.venuebooking.filter.JwtAuthorizationFilter@1791a81, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1e26482, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5df615, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@ee882c, org.springframework.security.web.session.SessionManagementFilter@1363abd, org.springframework.security.web.access.ExceptionTranslationFilter@10689af, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@12c571]
+2026-02-13 17:57:27.926  WARN 30420 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8080 is already in use
+2026-02-13 17:57:27.939  INFO 30420 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 17:57:27.946  INFO 30420 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 17:57:27.965 ERROR 30420 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2026-02-13 17:59:32.888  INFO 24904 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 24904 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 17:59:32.889 DEBUG 24904 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 17:59:32.890  INFO 24904 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 17:59:33.420  INFO 24904 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 17:59:33.422  INFO 24904 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 17:59:33.440  INFO 24904 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+2026-02-13 17:59:34.090  INFO 24904 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 17:59:34.097  INFO 24904 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 17:59:34.097  INFO 24904 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 17:59:34.243  INFO 24904 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 17:59:34.243  INFO 24904 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1315 ms
+2026-02-13 17:59:35.096 DEBUG 24904 --- [main] c.v.filter.JwtAuthenticationFilter       : Filter 'jwtAuthenticationFilter' configured for use
+2026-02-13 17:59:35.096 DEBUG 24904 --- [main] c.v.filter.JwtAuthorizationFilter        : Filter 'jwtAuthorizationFilter' configured for use
+2026-02-13 17:59:35.644  INFO 24904 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@12c571, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@86fe7b, org.springframework.security.web.context.SecurityContextPersistenceFilter@161d75a, org.springframework.security.web.header.HeaderWriterFilter@1ed9976, org.springframework.web.filter.CorsFilter@11da44f, org.springframework.security.web.authentication.logout.LogoutFilter@110fcb0, com.venuebooking.filter.JwtAuthenticationFilter@d8717d, com.venuebooking.filter.JwtAuthorizationFilter@1b269c4, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1e26482, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5df615, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@45679e, org.springframework.security.web.session.SessionManagementFilter@1363abd, org.springframework.security.web.access.ExceptionTranslationFilter@ce812e, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@10d57b1]
+2026-02-13 17:59:36.448  INFO 24904 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-02-13 17:59:36.455  INFO 24904 --- [main] c.venuebooking.VenueBookingApplication   : Started VenueBookingApplication in 3.892 seconds (JVM running for 4.17)
+2026-02-13 17:59:44.174  INFO 24904 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-13 17:59:44.174  INFO 24904 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-13 17:59:44.175  INFO 24904 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-02-13 18:11:32.202  INFO 31412 --- [main] c.venuebooking.VenueBookingApplication   : Starting VenueBookingApplication using Java 1.8.0_481 on DESKTOP-I9NJG0V with PID 31412 (C:\Users\qq474\Desktop\venu-test\backend\target\classes started by qq474 in C:\Users\qq474\Desktop\venu-test\backend)
+2026-02-13 18:11:32.205 DEBUG 31412 --- [main] c.venuebooking.VenueBookingApplication   : Running with Spring Boot v2.7.15, Spring v5.3.29
+2026-02-13 18:11:32.205  INFO 31412 --- [main] c.venuebooking.VenueBookingApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-13 18:11:32.914  INFO 31412 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-13 18:11:32.916  INFO 31412 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-02-13 18:11:32.936  INFO 31412 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+2026-02-13 18:11:33.658  INFO 31412 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2026-02-13 18:11:33.664  INFO 31412 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-13 18:11:33.665  INFO 31412 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.79]
+2026-02-13 18:11:33.784  INFO 31412 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-13 18:11:33.784  INFO 31412 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1530 ms
+2026-02-13 18:11:34.571 DEBUG 31412 --- [main] c.v.filter.JwtAuthenticationFilter       : Filter 'jwtAuthenticationFilter' configured for use
+2026-02-13 18:11:34.572 DEBUG 31412 --- [main] c.v.filter.JwtAuthorizationFilter        : Filter 'jwtAuthorizationFilter' configured for use
+2026-02-13 18:11:34.954  INFO 31412 --- [main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@9baa0c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@13bec6c, org.springframework.security.web.context.SecurityContextPersistenceFilter@3317c1, org.springframework.security.web.header.HeaderWriterFilter@5c8ef3, org.springframework.web.filter.CorsFilter@1f7a906, org.springframework.security.web.authentication.logout.LogoutFilter@18afcaa, com.venuebooking.filter.JwtAuthenticationFilter@13691e1, com.venuebooking.filter.JwtAuthorizationFilter@5c1a7c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@d16a4, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@c11750, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@154652c, org.springframework.security.web.session.SessionManagementFilter@1358a19, org.springframework.security.web.access.ExceptionTranslationFilter@10e031b, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@11e89fc]
+2026-02-13 18:11:35.771  INFO 31412 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2026-02-13 18:11:35.773  WARN 31412 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException
+2026-02-13 18:11:36.004  INFO 31412 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-02-13 18:11:36.011  INFO 31412 --- [main] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-02-13 18:11:36.033 ERROR 31412 --- [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:54) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:357) ~[spring-context-5.3.29.jar:5.3.29]
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[na:1.8.0_481]
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:156) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:124) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:938) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:586) ~[spring-context-5.3.29.jar:5.3.29]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147) ~[spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:731) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:408) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:307) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1303) [spring-boot-2.7.15.jar:2.7.15]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1292) [spring-boot-2.7.15.jar:2.7.15]
+	at com.venuebooking.VenueBookingApplication.main(VenueBookingApplication.java:17) [classes/:na]
+Caused by: java.lang.NullPointerException: null
+	at springfox.documentation.spring.web.WebMvcPatternsRequestConditionWrapper.getPatterns(WebMvcPatternsRequestConditionWrapper.java:56) ~[springfox-spring-webmvc-3.0.0.jar:3.0.0]
+	at springfox.documentation.RequestHandler.sortedPaths(RequestHandler.java:113) ~[springfox-core-3.0.0.jar:3.0.0]
+	at springfox.documentation.spi.service.contexts.Orderings.lambda$byPatternsCondition$3(Orderings.java:89) ~[springfox-spi-3.0.0.jar:3.0.0]
+	at java.util.Comparator.lambda$comparing$77a9974f$1(Comparator.java:469) ~[na:1.8.0_481]
+	at java.util.TimSort.countRunAndMakeAscending(TimSort.java:355) ~[na:1.8.0_481]
+	at java.util.TimSort.sort(TimSort.java:220) ~[na:1.8.0_481]
+	at java.util.Arrays.sort(Arrays.java:1512) ~[na:1.8.0_481]
+	at java.util.ArrayList.sort(ArrayList.java:1464) ~[na:1.8.0_481]
+	at java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:387) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.Sink$ChainedReference.end(Sink.java:258) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:483) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:472) ~[na:1.8.0_481]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:708) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:1.8.0_481]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:499) ~[na:1.8.0_481]
+	at springfox.documentation.spring.web.plugins.WebMvcRequestHandlerProvider.requestHandlers(WebMvcRequestHandlerProvider.java:81) ~[springfox-spring-webmvc-3.0.0.jar:3.0.0]
+	at java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:193) ~[na:1.8.0_481]
+	at java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1384) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:482) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:472) ~[na:1.8.0_481]
+	at java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:708) ~[na:1.8.0_481]
+	at java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234) ~[na:1.8.0_481]
+	at java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:499) ~[na:1.8.0_481]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.withDefaults(AbstractDocumentationPluginsBootstrapper.java:107) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.buildContext(AbstractDocumentationPluginsBootstrapper.java:91) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.bootstrapDocumentationPlugins(AbstractDocumentationPluginsBootstrapper.java:82) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at springfox.documentation.spring.web.plugins.DocumentationPluginsBootstrapper.start(DocumentationPluginsBootstrapper.java:100) ~[springfox-spring-web-3.0.0.jar:3.0.0]
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:179) ~[spring-context-5.3.29.jar:5.3.29]
+	... 14 common frames omitted
+

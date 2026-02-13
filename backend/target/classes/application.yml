@@ -1,0 +1,121 @@
+# Spring Boot 应用配置
+spring:
+  # 应用名称
+  application:
+    name: venue-booking-system
+  # 允许循环依赖（临时解决方案）
+  main:
+    allow-circular-references: true
+  # 数据库配置
+  datasource:
+    url: jdbc:mysql://localhost:3306/venue_booking?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  # Redis配置
+  redis:
+    host: localhost
+    port: 6379
+    password:
+    database: 0
+    # 禁用Redis自动配置
+    # 这样即使Redis不可用，应用也能启动
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1ms
+        max-idle: 8
+        min-idle: 0
+  # RabbitMQ配置
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    virtual-host: /
+  # 国际化配置
+  messages:
+    basename: i18n/messages
+    encoding: UTF-8
+  # 文件上传配置
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 100MB
+
+# MyBatis-Plus配置
+mybatis-plus:
+  # 实体扫描
+  type-aliases-package: com.venuebooking.entity
+  # 映射文件位置
+  mapper-locations: classpath*:mapper/**/*.xml
+  # 全局配置
+  global-config:
+    # 数据库相关配置
+    db-config:
+      # 主键类型
+      id-type: AUTO
+      # 逻辑删除字段名
+      logic-delete-field: deleted
+      # 逻辑删除值
+      logic-delete-value: 1
+      # 逻辑未删除值
+      logic-not-delete-value: 0
+    # 刷新mapper 调试神器
+    refresh: true
+  # 配置项
+  configuration:
+    # 日志
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    # 驼峰命名转换
+    map-underscore-to-camel-case: true
+    # 缓存
+    cache-enabled: false
+    # 懒加载
+    lazy-loading-enabled: false
+    # 按需加载
+    aggressive-lazy-loading: false
+
+# 服务器配置
+server:
+  # 端口
+  port: 8080
+  # 会话超时时间
+  servlet:
+    session:
+      timeout: 30m
+  # 编码
+  tomcat:
+    uri-encoding: UTF-8
+
+# 日志配置
+logging:
+  # 日志级别
+  level:
+    root: info
+    com.venuebooking: debug
+  # 日志文件
+  file:
+    name: logs/venue-booking-system.log
+    max-size: 10MB
+    max-history: 7
+
+# JWT配置
+jwt:
+  # 密钥
+  secret: venue-booking-system-secret-key
+  # 过期时间(毫秒)
+  expire: 86400000
+  # 刷新时间(毫秒)
+  refresh: 43200000
+
+# 自定义配置
+venue:
+  # 上传路径
+  upload-path: /data/upload
+  # 跨域配置
+  cors:
+    allowed-origins: "*"
+    allowed-methods: "*"
+    allowed-headers: "*"
+    max-age: 3600
